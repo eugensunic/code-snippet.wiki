@@ -36,7 +36,7 @@ JS
 ````
 ### Sum all numbers in nested array
 ES6
-
+````
 let a = [1, 2, 3, [1, 2, 3, 4]]
     .map(x => x)
     .reduce((acc1, y) => {
@@ -46,8 +46,9 @@ let a = [1, 2, 3, [1, 2, 3, 4]]
         return acc1 + y;
       }
     })
+````
 JS
-
+````
   let a = [1, 2, 3, [1, 2, 3, 4]];
 
   function sumValues(array) {
@@ -62,3 +63,4 @@ JS
     }
     return counter;
   }
+````
