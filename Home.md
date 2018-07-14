@@ -1,9 +1,11 @@
 ## object property values to array values
-
-JS
-    var array = [];
+````
+var array = [];
       for (var i in a) {
         for (var j in a[i]) {
           array.push((a[i])[j]);
         }
       }
+````
+JS
+    
