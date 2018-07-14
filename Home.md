@@ -34,7 +34,7 @@ JS
 
   }
 ````
-### Sum all numbers in nested array
+### sum all numbers in nested array
 ES6
 ````
 let a = [1, 2, 3, [1, 2, 3, 4]]
