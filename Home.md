@@ -1,9 +1,9 @@
-object property values to array values
+## object property values to array values
 
 JS
-`var array = [];`
-  `for (var i in a) {`
-    `for (var j in a[i]) {`
-      `array.push((a[i])[j]);`
-    `}`
-  `}`
+    var array = [];
+      for (var i in a) {
+        for (var j in a[i]) {
+          array.push((a[i])[j]);
+        }
+      }
