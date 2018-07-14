@@ -67,7 +67,12 @@ JS
 ### convert from array to object of values
 **input**: [1, 2, 3, 4, 5, 6]
 **output**: {0: 1, 1: 2, 2: 3, 3: 4, 4: 5, 5: 6}
-
+ES6
+````
+  var arr = [1, 2, 3, 4, 5, 6];
+  const obj = arr.reduce((obj, cur, i) => ({...obj, [i]: cur}), {})
+  console.log(obj)
+````
 JS
 ````
   var a = [1, 2, 3, 4, 5, 6];
