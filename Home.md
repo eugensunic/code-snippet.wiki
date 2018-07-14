@@ -34,3 +34,31 @@ JS
 
   }
 ````
+### Sum all numbers in nested array
+ES6
+
+let a = [1, 2, 3, [1, 2, 3, 4]]
+    .map(x => x)
+    .reduce((acc1, y) => {
+      if (Array.isArray(y)) {
+        return acc1 + y.reduce((acc2, x) => acc2 + x);
+      } else {
+        return acc1 + y;
+      }
+    })
+JS
+
+  let a = [1, 2, 3, [1, 2, 3, 4]];
+
+  function sumValues(array) {
+    let counter = 0;
+    for (let item of array) {
+      if (Array.isArray(item)) {
+        counter += sumValues(item);
+      }
+      else {
+        counter += item;
+      }
+    }
+    return counter;
+  }
