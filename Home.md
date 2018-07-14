@@ -11,5 +11,8 @@ JS
   }
 ````
 ES6
-
+````
+  var a = [{ z: 'nesto', c: 'opet', d: 'retro' }, { u: '1', r: '2', i: '3' }];
+  var b = a.reduce((acc, x) => [...acc, ...Object.values(x).map((y, i) => y)], []);
+````
     
