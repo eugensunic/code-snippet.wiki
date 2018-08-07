@@ -84,3 +84,15 @@ JS
 
   console.log(obj);
 ````
+### add elements in same level array
+
+ES6
+````
+const array = [[1], [2], [3], [4]];
+const reducer = (acc, cur, index) => {
+  return parseInt(acc) + cur.reduce((acc2, cur2) => {
+    return (acc2 + cur2), 0
+  })
+}
+
+````
